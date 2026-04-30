@@ -1,6 +1,6 @@
 # AWS Serverless MCP: DynamoDB API
 
-A serverless MCP (Model Context Protocol) backend on AWS that enables AI assistants to interact with DynamoDB tables conversationally. The architecture combines Lambda functions, API Gateway, and IAM security with a local proxy for transparent MCP communication.
+A serverless MCP (Model Context Protocol) backend on AWS that enables AI assistants to interact with DynamoDB tables conversationally. The architecture combines Lambda functions, API Gateway, and IAM security with a local proxy for transparent MCP communication. Read more here: https://dev.to/aws-builders/building-a-serverless-dynamodb-mcp-making-your-ai-talk-to-your-database-3jne
 
 ## Overview
 
